@@ -21,4 +21,6 @@ Age          0.0239308  0.0080969   2.956 0.007819 **
 
 The coefficient values are estimated. We can determine the confidence interval of what should be the true estimates
 (coeff+2*SE,coeff-2*SE)
+
+
 AGST will lie in between (0.60+2*0.098,0.60-2*0.098)
