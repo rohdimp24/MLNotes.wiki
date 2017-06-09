@@ -35,3 +35,5 @@ pvalue detrmines the probability of accepting the Null hypothesis. the Null is t
 So if the p value is very small < 0.05 it means it is very unlikely that the Null is true and hence we cannot avoid using the coefficient
 
 * Calculating the CI for the coefficient will give the range of variation that this coefficient can bring on the dependent Y. (0.42,0.53) will tell that for 95% times the value will be in this range and the effect will be 0.42 to 0.53 times X
+
+* Also the CI will not contain 0 if the coefficient is significant ...meaning you will have some effect of this variable on the Y in 95% time
