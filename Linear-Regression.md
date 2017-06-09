@@ -29,3 +29,7 @@ AGST will lie in between (0.60+2*0.098,0.60-2*0.098)
 
 Y=0*X+bo
 we can determine if the relationship is there or not using the hypotheis testsing
+
+* The way to read the meaning of the line in summary is 
+pvalue detrmines the probability of accepting the Null hypothesis. the Null is that the coefficient has no effect on Y. 
+So if the p value is very small < 0.05 it means it is very unlikely that the Null is true and hence we cannot avoid using the coefficient
