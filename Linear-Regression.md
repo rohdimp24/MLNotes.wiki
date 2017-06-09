@@ -24,3 +24,8 @@ The coefficient values are estimated. We can determine the confidence interval o
 
 
 AGST will lie in between (0.60+2*0.098,0.60-2*0.098)
+
+* If the Y and X are not related then the coefficient of X will be 0
+
+Y=0*X+bo
+we can determine if the relationship is there or not using the hypotheis testsing
