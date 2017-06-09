@@ -7,6 +7,6 @@
 
 * The **testing model** R2 can be in negative as it can do worse on the unknown data
 
-* you should check if the variables are multicolinear...also you should remove the variable one at a time and see the effect as they are being insignificant together but may be significant independently
+* you should check if the variables are **multicolinear**...also you should remove the variable one at a time and see the effect as they are being insignificant together but may be significant independently
 
-* For the **correlation **to be of concern the value should typically be higher than 0.7 or less than -0.7
+* For the **correlation** to be of concern the value should typically be higher than 0.7 or less than -0.7
